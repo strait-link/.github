@@ -2,7 +2,7 @@
 
 Strait is a deep-linking service for mobile apps. A tap on a short link in WhatsApp, Instagram, SMS or email opens your app on the right screen, or sends the person to the app store and opens that screen after the install. Every tap is recorded.
 
-It is also a replacement for Firebase Dynamic Links, which Google shut down on 25 August 2025.
+It is also a replacement for Firebase Dynamic Links, which Google shuts down on 11 January 2027.
 
 - Website: [straitlink.in](https://straitlink.in/)
 - Docs and quick starts: [straitlink.in/docs](https://straitlink.in/docs/)
